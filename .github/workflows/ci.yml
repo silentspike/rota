@@ -282,7 +282,7 @@ jobs:
         run: |
           pin=$(python3 -B tools/rust-pin.py)
           echo "toolchain=$pin" >> "$GITHUB_OUTPUT"
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # stable
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # stable
         with:
           toolchain: ${{ steps.pin.outputs.toolchain }}
           components: rustfmt, clippy
@@ -392,7 +392,7 @@ jobs:
         run: |
           pin=$(python3 -B tools/rust-pin.py)
           echo "toolchain=$pin" >> "$GITHUB_OUTPUT"
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # stable
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # stable
         with:
           toolchain: ${{ steps.pin.outputs.toolchain }}
       - name: Gepinnter Compiler aktiv
